@@ -1,0 +1,5 @@
+cryptography>=42
+markdown-it-py>=3
+Pygments>=2.17
+matplotlib>=3.8
+reportlab>=4
